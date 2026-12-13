@@ -32,7 +32,10 @@ Project Details:
 - Team Name: InnovationX
 - My Role: Team Leader
 
-🔗 "View FoodBridge Repository" (https://github.com/codeby-krishna/FoodBridge)
+Project Links:
+
+- 🌐 "Live Demo – FoodBridge" (https://food-bridge-ndpx-azure.vercel.app/)
+- 💻 "GitHub Repository" (https://github.com/codeby-krishna/FoodBridge)
 
 2. Aawaz Adhikar ⚖️
 
@@ -47,7 +50,10 @@ Hackathon Details:
 - Team Name: InnovationX
 - My Role: Team Leader
 
-🌐 "Visit Live Project – Aawaz Adhikar" (https://aawaz-adhikar-web.vercel.app/)
+Project Links:
+
+- 🌐 "Live Demo – Aawaz Adhikar" (https://aawaz-adhikar-web.vercel.app/)
+- 💻 "GitHub Repository" (https://github.com/codeby-krishna/Aawaz-Adhikar)
 
 📫 Connect With Me
 
